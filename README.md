@@ -2,7 +2,7 @@
 
 Full-stack and AI engineer in the San Francisco Bay Area. I'm finishing an MS in Computer Science at Northeastern University (May 2027).
 
-Before software, I spent seven years in audit, investment and business operations. Now I build the software: AI products, end to end, tested like the numbers matter.
+Before software, I spent ten years in consulting, audit, investment and business operations. Now I build the software: AI products, end to end, tested like the numbers matter.
 
 **Open to Summer 2027 internships and new-grad roles in full-stack and AI engineering.**
 
@@ -26,4 +26,4 @@ TypeScript · JavaScript · Python · SQL · React · Next.js · Node.js · Fast
 
 ### Find me
 
-[LinkedIn](https://www.linkedin.com/in/xuanyou-liu)
+[Portfolio](https://joshliu.space) · [LinkedIn](https://www.linkedin.com/in/xuanyou-liu)
