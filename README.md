@@ -14,8 +14,8 @@ Next.js, TypeScript, Python/FastAPI, PostgreSQL, Claude API. Every number the AI
 **[Expense Splitter](https://github.com/JoshLiu111/expense-splitter)**: multi-currency group expenses that always balance · [live](https://expense-splitter-fawn.vercel.app) · [try as guest](https://expense-splitter-fawn.vercel.app/guest)
 Next.js, TypeScript, PostgreSQL, Drizzle ORM. Integer-cent money, debt simplification in at most n-1 payments, about 510 tests.
 
-**[Portfolio CMS](https://github.com/JoshLiu111/Portfolio-frontend)**: the content-management platform behind my portfolio site · [live](https://portfolio-frontend-mu-seven.vercel.app)
-React Router, TypeScript, Express REST API, PostgreSQL/Prisma, Redis, Docker.
+**Portfolio CMS**: the full-stack content-management platform behind my portfolio site · [live](https://my-portfolio-frontend-kappa-lemon.vercel.app)
+React, TypeScript, Express REST API, PostgreSQL/Prisma, Redis, JWT auth, admin panel.
 
 ### How I build
 
@@ -25,8 +25,8 @@ React Router, TypeScript, Express REST API, PostgreSQL/Prisma, Redis, Docker.
 
 ### Tech
 
-TypeScript · JavaScript · Python · SQL · React · Next.js · Node.js · Express · FastAPI · PostgreSQL · Redis · Docker · Vercel · GitHub Actions
+TypeScript · JavaScript · Python · SQL · React · Next.js · Node.js · Express · FastAPI · PostgreSQL · Redis · Vercel · GitHub Actions
 
 ### Find me
 
-[LinkedIn](https://www.linkedin.com/in/xuanyou-liu) · [Portfolio](https://portfolio-frontend-mu-seven.vercel.app)
+[LinkedIn](https://www.linkedin.com/in/xuanyou-liu) · [Portfolio](https://my-portfolio-frontend-kappa-lemon.vercel.app)
